@@ -5,13 +5,18 @@
 //  Created by Maram on 02/05/1447 AH.
 //
 
+
 import SwiftUI
+import SwiftData
 
 @main
-struct L__NewApp: App {
+struct MyLearningAppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environmentObject(GoalManager.shared)
+                .modelContainer(for: GoalModel.self)
         }
     }
 }
+

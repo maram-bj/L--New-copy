@@ -45,6 +45,26 @@
 			path = "L- NewUITests";
 			sourceTree = "<group>";
 		};
+		88681F9C2EABD4F2009F6C0A /* ViewsModel */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ViewsModel;
+			sourceTree = "<group>";
+		};
+		88681FB22EABD504009F6C0A /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		886ACDD72EAEC7D200E395AA /* Comonents */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Comonents;
+			sourceTree = "<group>";
+		};
+		886ACDE32EAEC7E400E395AA /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,10 +95,14 @@
 		88681F522EABCED1009F6C0A = {
 			isa = PBXGroup;
 			children = (
+				886ACDD72EAEC7D200E395AA /* Comonents */,
+				88681FB22EABD504009F6C0A /* Views */,
+				88681F9C2EABD4F2009F6C0A /* ViewsModel */,
 				88681F5D2EABCED1009F6C0A /* L- New */,
 				88681F6B2EABCED3009F6C0A /* L- NewTests */,
 				88681F752EABCED3009F6C0A /* L- NewUITests */,
 				88681F5C2EABCED1009F6C0A /* Products */,
+				886ACDE32EAEC7E400E395AA /* Models */,
 			);
 			sourceTree = "<group>";
 		};
@@ -109,6 +133,10 @@
 			);
 			fileSystemSynchronizedGroups = (
 				88681F5D2EABCED1009F6C0A /* L- New */,
+				88681F9C2EABD4F2009F6C0A /* ViewsModel */,
+				88681FB22EABD504009F6C0A /* Views */,
+				886ACDD72EAEC7D200E395AA /* Comonents */,
+				886ACDE32EAEC7E400E395AA /* Models */,
 			);
 			name = "L- New";
 			packageProductDependencies = (
